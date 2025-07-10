@@ -12,8 +12,6 @@
 
 [Development](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#development)
 
-[Programming Language](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#programming-language)
-
 [Technical Implementation](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#technical-implementation)
 
 [Author](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#author)
