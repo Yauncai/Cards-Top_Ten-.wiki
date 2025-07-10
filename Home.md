@@ -1,13 +1,13 @@
 # Table of Contents
 
-[Introduction](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#introduction)
+[Introduction](https://github.com/Yauncai/Cards-Top_Ten-/wiki/Introduction)
 
-[Game Overview](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#game-overview)
+[Game Overview](https://github.com/Yauncai/Cards-Top_Ten-/wiki/Game-OverView)
 
-[How to Play](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#how-to-play)
+[How to Play](https://github.com/Yauncai/Cards-Top_Ten-/wiki/Game-Rules)
 
-[Development](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#development)
+[Development](https://github.com/Yauncai/Cards-Top_Ten-/wiki/Programming-Language)
 
-[Technical Implementation](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#technical-implementation)
+[Technical Implementation](https://github.com/Yauncai/Cards-Top_Ten-/wiki/Technical-Implementation)
 
-[Author](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#author)
+[Author](https://github.com/Yauncai/Cards-Top_Ten-/wiki/Author)
