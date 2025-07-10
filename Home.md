@@ -6,10 +6,6 @@
 
 [How to Play](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#how-to-play)
 
-[Card Values](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#card-values)
-
-[Game Rules](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#game-rules)
-
 [Development](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#development)
 
 [Technical Implementation](https://github.com/Yauncai/Cards-Top_Ten-/wiki/_new#technical-implementation)
